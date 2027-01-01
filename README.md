@@ -33,10 +33,10 @@ Hi, I'm **Taha Hussain**, a 2nd-year undergraduate at **IIT Bhilai**. I'm a full
 - 🤖 Interested in AI/ML, software development, and open source
 - 🧠 Currently exploring Deep Learning and building projects
 - 🐙 GitHub: [github.com/Taha254511](https://github.com/Taha254511)
+- 🌐 Portfolio: [taha-hussain-portfolio.vercel.app](https://taha-hussain-portfolio.vercel.app)
 - 💼 LinkedIn: [linkedin.com/in/taha-hussain-248429368](https://www.linkedin.com/in/taha-hussain-248429368/)
 - ⭐ Total stars: **0**
 - 📧 Email: [hussaintaha1111@gmail.com](mailto:hussaintaha1111@gmail.com)
-- 🌐 Portfolio: [taha-hussain-portfolio.vercel.app](https://taha-hussain-portfolio.vercel.app)
 
 ---
 
@@ -192,6 +192,7 @@ Hi, I'm **Taha Hussain**, a 2nd-year undergraduate at **IIT Bhilai**. I'm a full
 ### 📫 Reach Me
 
 - 🐙 GitHub: [github.com/Taha254511](https://github.com/Taha254511)
+- 🌐 Portfolio: [taha-hussain-portfolio.vercel.app](https://taha-hussain-portfolio.vercel.app)
 - 💼 LinkedIn: [linkedin.com/in/taha-hussain-248429368](https://www.linkedin.com/in/taha-hussain-248429368/)
 - ⭐ Total stars: **0**
 - 📧 Email: [hussaintaha1111@gmail.com](mailto:hussaintaha1111@gmail.com)
