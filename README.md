@@ -27,15 +27,14 @@
 
 ### 👨‍💻 About Me
 
-Hi, I'm **Taha Hussain**, a 2nd-year undergraduate at **IIT Bhilai**. I'm a full-stack developer with machine learning knowledge, and I enjoy building software that people can actually use.
+Hi, I'm **Taha Hussain**, a 2nd-year undergraduate at **IIT Bhilai**, passionate about building impactful software and exploring intelligent technologies.
 
-- 💻 Full-stack developer with ML knowledge
-- 🤖 Interested in AI/ML, software development, and open source
-- 🧠 Currently exploring Deep Learning and building projects
-- 🌐 Portfolio: [taha-hussain-portfolio.vercel.app](https://taha-hussain-portfolio.vercel.app)
-- ⭐ Total stars: **0**
-- 📧 Email: [hussaintaha1111@gmail.com](mailto:hussaintaha1111@gmail.com)
-
+- 💻 Full-stack developer with a strong foundation in Machine Learning.
+- 🤖 Interested in AI/ML, Software Engineering, and Open Source Development.
+- 🌍 Actively contributing to open-source projects and collaborating with developer communities.
+- 🧠 Currently exploring Deep Learning, Neural Networks, and Generative AI.
+- 🚀 Building practical projects and contributing to open-source communities.
+- 🎯 Always eager to learn new technologies and solve real-world problems.
 ---
 
 ### 🚀 Currently Working On
