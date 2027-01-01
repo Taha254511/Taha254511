@@ -35,40 +35,34 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### 01 / who_am_i
-
-I'm a **full-stack developer** who likes taking an idea, building the frontend and backend, and putting it online.
-
+      <h3>01 / who_am_i</h3>
+      <p>I'm a <b>full-stack developer</b> who likes taking an idea, building the frontend and backend, and putting it online.</p>
     </td>
     <td width="50%" valign="top">
-
-### 02 / what_i_do
-
-- build MERN apps with auth, APIs, and databases
-- ship AI chat, assistants, and agent experiments
-- deploy projects so they can be tried, not just cloned
-
+      <h3>02 / what_i_do</h3>
+      <ul>
+        <li>build MERN apps with auth, APIs, and databases</li>
+        <li>ship AI chat, assistants, and agent experiments</li>
+        <li>deploy projects so they can be tried, not just cloned</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### 03 / current_mode
-
-- **SigmaGPT**: AI chat with threads, file uploads, and voice typing
-- **Stayvia**: listings, reviews, image uploads, and auth
-- more AI tools with Flask, Streamlit, and Groq
-
+      <h3>03 / current_mode</h3>
+      <ul>
+        <li><b>SigmaGPT</b>: AI chat with threads, file uploads, and voice typing</li>
+        <li><b>Stayvia</b>: listings, reviews, image uploads, and auth</li>
+        <li>more AI tools with Flask, Streamlit, and Groq</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-
-### 04 / how_i_work
-
-- start with a real user flow, then fill in the stack
-- keep the UI simple and the features useful
-- document the project and ship a live demo when I can
-
+      <h3>04 / how_i_work</h3>
+      <ul>
+        <li>start with a real user flow, then fill in the stack</li>
+        <li>keep the UI simple and the features useful</li>
+        <li>document the project and ship a live demo when I can</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -160,8 +154,8 @@ I'm a **full-stack developer** who likes taking an idea, building the frontend a
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Taha254511&show_icons=true&hide_border=true&count_private=true" alt="Taha Hussain GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taha254511&layout=compact&hide_border=true" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats-one.vercel.app/api?username=Taha254511&show_icons=true&hide_border=true&count_private=true" alt="Taha Hussain GitHub stats" />
+  <img height="170" src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=Taha254511&layout=compact&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
