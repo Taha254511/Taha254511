@@ -29,7 +29,6 @@
 
 Hi, I'm **Taha Hussain**, a 2nd-year undergraduate at **IIT Bhilai**. I'm a full-stack developer with machine learning knowledge, and I enjoy building software that people can actually use.
 
-- 🎓 2nd-year undergraduate at **IIT Bhilai**
 - 💻 Full-stack developer with ML knowledge
 - 🤖 Interested in AI/ML, software development, and open source
 - 🧠 Currently exploring Deep Learning and building projects
