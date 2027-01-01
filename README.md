@@ -32,6 +32,10 @@ Hi, I'm **Taha Hussain**, a 2nd-year undergraduate at **IIT Bhilai**. I'm a full
 - 💻 Full-stack developer with ML knowledge
 - 🤖 Interested in AI/ML, software development, and open source
 - 🧠 Currently exploring Deep Learning and building projects
+- 🐙 GitHub: [github.com/Taha254511](https://github.com/Taha254511)
+- 💼 LinkedIn: [linkedin.com/in/taha-hussain-248429368](https://www.linkedin.com/in/taha-hussain-248429368/)
+- ⭐ Total stars: **0**
+- 📧 Email: [hussaintaha1111@gmail.com](mailto:hussaintaha1111@gmail.com)
 - 🌐 Portfolio: [taha-hussain-portfolio.vercel.app](https://taha-hussain-portfolio.vercel.app)
 
 ---
@@ -179,21 +183,15 @@ Hi, I'm **Taha Hussain**, a 2nd-year undergraduate at **IIT Bhilai**. I'm a full
   <img height="170" src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=Taha254511&layout=compact&hide_border=true" alt="Most used languages" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Total%20Stars-0-181717?style=for-the-badge&logo=github&logoColor=white" alt="Total stars" />
+</p>
+
 ---
 
 ### 📫 Reach Me
 
-<p>
-  <a href="https://github.com/Taha254511">
-    <img src="https://img.shields.io/badge/GitHub-Taha254511-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <a href="https://taha-hussain-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-taha--hussain--portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/taha-hussain-248429368/">
-    <img src="https://img.shields.io/badge/LinkedIn-taha--hussain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hussaintaha1111@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hussaintaha1111%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+- 🐙 GitHub: [github.com/Taha254511](https://github.com/Taha254511)
+- 💼 LinkedIn: [linkedin.com/in/taha-hussain-248429368](https://www.linkedin.com/in/taha-hussain-248429368/)
+- ⭐ Total stars: **0**
+- 📧 Email: [hussaintaha1111@gmail.com](mailto:hussaintaha1111@gmail.com)
